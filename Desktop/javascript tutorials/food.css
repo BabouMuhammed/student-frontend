@@ -1,0 +1,11 @@
+body{
+    align-items: center;
+    text-align: start ;
+    font-size: 3em;
+}
+#mySubmit{
+    font-size: 0.5em;
+    padding: 5px 5px;
+    border-radius: 10px;
+    background-color: rgb(100, 150, 200);
+}
